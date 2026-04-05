@@ -1,0 +1,183 @@
+{
+  "stock_code": "600519.SH",
+  "analysis_date": "2026-04-05 18:58:01",
+  "data_points": 260,
+  "factor_results": {
+    "momentum_5d": {
+      "factor_name": "momentum_5d",
+      "factor_info": {
+        "name": "5日动量",
+        "description": "过去5日的价格动量",
+        "category": "momentum",
+        "formula": "close / close.shift(5) - 1"
+      },
+      "data_points": 245,
+      "ic": -0.097,
+      "ir": 0.1399,
+      "top_minus_bottom": -0.0134,
+      "group_returns": {
+        "group_1": 0.0164,
+        "group_2": 0.0114,
+        "group_3": 0.0066,
+        "group_4": 0.0184,
+        "group_5": 0.0029
+      },
+      "analysis_date": "2026-04-05 18:58:01"
+    },
+    "momentum_20d": {
+      "factor_name": "momentum_20d",
+      "factor_info": {
+        "name": "20日动量",
+        "description": "过去20日的价格动量",
+        "category": "momentum",
+        "formula": "close / close.shift(20) - 1"
+      },
+      "data_points": 230,
+      "ic": 0.0238,
+      "ir": 0.0718,
+      "top_minus_bottom": 0.0068,
+      "group_returns": {
+        "group_1": 0.012,
+        "group_2": 0.0141,
+        "group_3": 0.0009,
+        "group_4": 0.0075,
+        "group_5": 0.0188
+      },
+      "analysis_date": "2026-04-05 18:58:01"
+    },
+    "volatility_20d": {
+      "factor_name": "volatility_20d",
+      "factor_info": {
+        "name": "20日波动率",
+        "description": "过去20日的价格波动率",
+        "category": "volatility",
+        "formula": "close.pct_change().rolling(20).std()"
+      },
+      "data_points": 230,
+      "ic": -0.0436,
+      "ir": -0.4133,
+      "top_minus_bottom": -0.0091,
+      "group_returns": {
+        "group_1": 0.0213,
+        "group_2": 0.0104,
+        "group_3": -0.0006,
+        "group_4": 0.01,
+        "group_5": 0.0122
+      },
+      "analysis_date": "2026-04-05 18:58:01"
+    },
+    "atr_14d": {
+      "factor_name": "atr_14d",
+      "factor_info": {
+        "name": "14日ATR",
+        "description": "14日平均真实波幅",
+        "category": "volatility",
+        "formula": "max(high - low, abs(high - close.shift()), abs(low - close.shift())).rolling(14).mean()"
+      },
+      "data_points": 237,
+      "ic": 0.1578,
+      "ir": -0.0475,
+      "top_minus_bottom": 0.017,
+      "group_returns": {
+        "group_1": 0.0041,
+        "group_2": 0.0008,
+        "group_3": 0.0105,
+        "group_4": 0.0158,
+        "group_5": 0.0212
+      },
+      "analysis_date": "2026-04-05 18:58:01"
+    },
+    "volume_ratio_5d": {
+      "factor_name": "volume_ratio_5d",
+      "factor_info": {
+        "name": "5日量比",
+        "description": "当前成交量与5日平均成交量的比值",
+        "category": "volume",
+        "formula": "volume / volume.rolling(5).mean()"
+      },
+      "data_points": 246,
+      "ic": -0.0086,
+      "ir": -0.0465,
+      "top_minus_bottom": 0.0031,
+      "group_returns": {
+        "group_1": 0.0088,
+        "group_2": 0.0209,
+        "group_3": 0.011,
+        "group_4": 0.0043,
+        "group_5": 0.012
+      },
+      "analysis_date": "2026-04-05 18:58:01"
+    },
+    "price_volume_corr_20d": {
+      "factor_name": "price_volume_corr_20d",
+      "factor_info": {
+        "name": "20日价量相关性",
+        "description": "价格与成交量的20日滚动相关性",
+        "category": "volume",
+        "formula": "close.rolling(20).corr(volume)"
+      },
+      "data_points": 231,
+      "ic": -0.1097,
+      "ir": -0.2111,
+      "top_minus_bottom": -0.0131,
+      "group_returns": {
+        "group_1": 0.0149,
+        "group_2": 0.0184,
+        "group_3": 0.0084,
+        "group_4": 0.0107,
+        "group_5": 0.0018
+      },
+      "analysis_date": "2026-04-05 18:58:01"
+    },
+    "rsi_14d": {
+      "factor_name": "rsi_14d",
+      "factor_info": {
+        "name": "14日RSI",
+        "description": "14日相对强弱指数",
+        "category": "technical",
+        "formula": "100 - 100 / (1 + (up_changes.rolling(14).mean() / down_changes.rolling(14).mean()))"
+      },
+      "data_points": 237,
+      "ic": -0.0441,
+      "ir": 0.0334,
+      "top_minus_bottom": -0.0096,
+      "group_returns": {
+        "group_1": 0.0098,
+        "group_2": 0.0069,
+        "group_3": 0.0229,
+        "group_4": 0.0129,
+        "group_5": 0.0002
+      },
+      "analysis_date": "2026-04-05 18:58:01"
+    },
+    "macd_signal": {
+      "factor_name": "macd_signal",
+      "factor_info": {
+        "name": "MACD信号",
+        "description": "MACD指标信号线",
+        "category": "technical",
+        "formula": "ema(close, 12) - ema(close, 26)"
+      },
+      "data_points": 250,
+      "ic": 0.0461,
+      "ir": 0.0652,
+      "top_minus_bottom": -0.0023,
+      "group_returns": {
+        "group_1": 0.0145,
+        "group_2": 0.0096,
+        "group_3": -0.0073,
+        "group_4": 0.0294,
+        "group_5": 0.0122
+      },
+      "analysis_date": "2026-04-05 18:58:01"
+    }
+  },
+  "best_factor": {
+    "name": "atr_14d",
+    "display_name": "14日ATR",
+    "ic": 0.1578,
+    "ir": -0.0475,
+    "tmb": 0.017
+  },
+  "data_source_type": "enhanced"
+}

@@ -1,0 +1,108 @@
+{
+  "decision_brief": {
+    "answer": "发现3个表现优异的因子",
+    "evidence": {
+      "top_factors": [
+        {
+          "factor_name": "momentum_20d",
+          "ic": 0.7047687406795299,
+          "ir": 11.187856917901241,
+          "stability_score": 0.20455302015024174
+        },
+        {
+          "factor_name": "volatility_20d",
+          "ic": -0.0968807182132633,
+          "ir": -1.5379337233777233,
+          "stability_score": 0.09225319655473097
+        },
+        {
+          "factor_name": "market_beta",
+          "ic": 0.04632644359282629,
+          "ir": 0.7354094932360797,
+          "stability_score": 0.04445591033736174
+        }
+      ],
+      "overall_assessment": "良好 - 因子有一定预测能力",
+      "high_ic_factor_count": 2
+    },
+    "confidence": 0.6,
+    "caveats": [
+      "统计严谨性检查通过，结果可靠"
+    ],
+    "recommended_actions": [
+      {
+        "factor": "momentum_20d",
+        "action": "增加权重",
+        "suggested_weight": "中等权重 (10-20%)",
+        "rationale": "有一定预测能力",
+        "monitoring_frequency": "每日监控"
+      },
+      {
+        "factor": "volatility_20d",
+        "action": "增加权重",
+        "suggested_weight": "中等权重 (10-20%)",
+        "rationale": "有一定预测能力",
+        "monitoring_frequency": "每日监控"
+      },
+      {
+        "factor": "market_beta",
+        "action": "增加权重",
+        "suggested_weight": "低权重 (5-10%)",
+        "rationale": "预测能力一般但可作为补充",
+        "monitoring_frequency": "每日监控"
+      }
+    ],
+    "next_steps": [
+      "在模拟盘中测试前3个因子",
+      "监控因子衰减情况",
+      "每周更新因子表现分析"
+    ]
+  },
+  "metric_contract": {
+    "entity": "股票因子",
+    "grain": "日频",
+    "numerator": "因子收益率",
+    "denominator": "因子波动率",
+    "time_window": "2025-10-02 至 2025-12-31",
+    "timezone": "Asia/Shanghai",
+    "filters": "分析周期: recent_90d",
+    "exclusions": "缺失值、异常值（3σ以外）",
+    "source_of_truth": "对齐后的因子和收益率数据",
+    "sample_size": 65,
+    "factor_count": 10
+  },
+  "analysis_timestamp": "2026-04-05T18:48:14.784952",
+  "factor_count": 10,
+  "top_factors": [
+    {
+      "factor_name": "momentum_20d",
+      "ic": 0.7047687406795299,
+      "ir": 11.187856917901241,
+      "stability_score": 0.20455302015024174
+    },
+    {
+      "factor_name": "volatility_20d",
+      "ic": -0.0968807182132633,
+      "ir": -1.5379337233777233,
+      "stability_score": 0.09225319655473097
+    },
+    {
+      "factor_name": "market_beta",
+      "ic": 0.04632644359282629,
+      "ir": 0.7354094932360797,
+      "stability_score": 0.04445591033736174
+    },
+    {
+      "factor_name": "quality_roe",
+      "ic": 0.03422466653909872,
+      "ir": 0.5432997381994131,
+      "stability_score": 0.03277085484206487
+    },
+    {
+      "factor_name": "size_market_cap",
+      "ic": 0.025222040268557837,
+      "ir": 0.4003874766495648,
+      "stability_score": 0.023526116651574922
+    }
+  ]
+}

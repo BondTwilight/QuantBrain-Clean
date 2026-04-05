@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-04-05T22:30:30.655825",
+  "system_status": {
+    "initialized_at": "2026-04-05T22:30:30.651838",
+    "total_decisions": 3,
+    "success_rate": 0.0,
+    "active_strategy": null,
+    "last_evolution": "2026-04-05T22:30:30.655718",
+    "current_success_rate": {
+      "total": 1,
+      "successful": 1,
+      "rate": 1.0
+    },
+    "success_patterns_count": 0,
+    "total_experiences": 3,
+    "total_strategies": 0
+  },
+  "success_patterns": [],
+  "recent_decisions": [
+    {
+      "id": "exp_20260405_223030_000001.SZ",
+      "timestamp": "2026-04-05T22:30:30.652811",
+      "stock_code": "000001.SZ",
+      "decision": "HOLD",
+      "rationale": "网络搜索信息",
+      "confidence": 0.5,
+      "result": null,
+      "profit_loss": null,
+      "lessons_learned": null
+    },
+    {
+      "id": "exp_20260405_223030_600519.SH",
+      "timestamp": "2026-04-05T22:30:30.653801",
+      "stock_code": "600519.SH",
+      "decision": "HOLD",
+      "rationale": "网络搜索信息",
+      "confidence": 0.5,
+      "result": null,
+      "profit_loss": null,
+      "lessons_learned": null
+    },
+    {
+      "id": "exp_20260405_223030_000858.SZ",
+      "timestamp": "2026-04-05T22:30:30.654539",
+      "stock_code": "000858.SZ",
+      "decision": "HOLD",
+      "rationale": "网络搜索信息",
+      "confidence": 0.5,
+      "result": "SUCCESS",
+      "profit_loss": 0.03,
+      "lessons_learned": "实际结果: SUCCESS, 盈亏: 0.03, 用户反馈: 测试反馈",
+      "updated_at": "2026-04-05T22:30:30.655103"
+    }
+  ],
+  "top_strategies": [],
+  "recommendations": [
+    "当前成功率较高，可以适当增加交易规模",
+    "决策样本较少，建议积累更多经验数据"
+  ]
+}

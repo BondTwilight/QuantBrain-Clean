@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-04-05T21:48:33.990472",
+  "total_time": 0.03,
+  "passed": 6,
+  "failed": 0,
+  "results": [
+    {
+      "name": "知识学习",
+      "success": true,
+      "detail": "7个知识源"
+    },
+    {
+      "name": "因子验证",
+      "success": true,
+      "detail": "8/8有效"
+    },
+    {
+      "name": "策略生成",
+      "success": true,
+      "detail": "15因子5组体系"
+    },
+    {
+      "name": "回测验证",
+      "success": true,
+      "detail": "夏普=0.43"
+    },
+    {
+      "name": "自适应优化",
+      "success": true,
+      "detail": "市场=volatile, 5因子"
+    },
+    {
+      "name": "策略进化",
+      "success": true,
+      "detail": "Sharpe=1.112"
+    }
+  ],
+  "optimizer_summary": {
+    "optimization": {
+      "total": 1,
+      "best_score": 1.1120841557090198,
+      "latest_method": "genetic_algorithm"
+    },
+    "model_updates": {
+      "total": 0,
+      "best_score": 0,
+      "latest_reason": "none"
+    },
+    "strategy_evolutions": {
+      "total": 1,
+      "with_improvement": 1,
+      "latest_type": "mutation"
+    },
+    "market_states": {
+      "total_detections": 0,
+      "latest_state": "unknown"
+    }
+  }
+}

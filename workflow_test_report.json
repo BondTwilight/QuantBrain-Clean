@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-04-05T21:29:40.413482",
+  "total": 12,
+  "passed": 12,
+  "failed": 0,
+  "warned": 0,
+  "details": {
+    "pandas": "pandas 3.0.2 ✅",
+    "numpy": "numpy 2.4.4 ✅",
+    "plotly": "plotly ✅",
+    "matplotlib": "matplotlib ✅",
+    "akshare": "akshare ✅",
+    "baostock": "baostock ✅",
+    "FactorEngine": "FactorEngine ✅",
+    "GeneticProgrammer": "GeneticProgrammer ✅",
+    "FactorAnalyzer": "FactorAnalyzer ✅",
+    "StrategyEnsemble": "StrategyEnsemble ✅",
+    "EvolutionScheduler": "EvolutionScheduler ✅",
+    "skill": "✅ 全部 6 个指令就绪"
+  }
+}
